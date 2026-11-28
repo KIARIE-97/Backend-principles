@@ -37,7 +37,7 @@
 - User
 - Order
 - Product
-- OrderItem
+- OrderItem =came along r/ship  oi deleted
 
 ### Relationships
 
